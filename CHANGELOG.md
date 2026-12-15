@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/no-std-rs/micro-h2/compare/v0.2.0...v0.2.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* update dependencies to resolve RustSec advisories ([#20](https://github.com/no-std-rs/micro-h2/issues/20)) ([abfb804](https://github.com/no-std-rs/micro-h2/commit/abfb8045c8e45d7d4500ed31c25632f96f96e4de))
+
 ## [0.2.0](https://github.com/no-std-rs/micro-h2/compare/v0.1.0...v0.2.0) (2026-10-11)
 
 
